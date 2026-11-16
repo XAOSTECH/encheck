@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "repository": "encheck",
+    "current_branch": "main",
+    "repo_url": "https://github.com/XAOSTECH/encheck",
+    "generated": "2026-11-09T15:34:57Z",
+    "max_commits": 500
+  },
+  "commits": [
+  {
+    "sha": "70a409cfd10575af42ccc9e279ceb9cdae641261",
+    "short": "70a409c",
+    "parents": "",
+    "author": "xaoscience",
+    "email": "69734795+xaoscience@users.noreply.github.com",
+    "date": "2026-11-09T15:34:57Z",
+    "timestamp": 1794238497,
+    "subject": "chore(dc-init): load all templates",
+    "refs": "HEAD -> main, origin/main"
+  }
+],
+  "branches": [
+  {"name":"70a409cfd10575af42ccc9e279ceb9cdae641261 chore(dc-init): load all templates","sha":"*","current":false,"merged":false}
+],
+  "tags": [
+
+]
+}
