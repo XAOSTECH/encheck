@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://github.com/XAOSTECH/encheck"><img alt="GitHub repo" src="https://img.shields.io/badge/GitHub-XAOSTECH%2Fencheck-181717?style=for-the-badge&logo=github"></a>
   <a href="https://github.com/XAOSTECH/encheck/releases"><img alt="GitHub release" src="https://img.shields.io/github/v/release/XAOSTECH/encheck?style=for-the-badge&logo=semantic-release&color=blue"></a>
-  <a href="https://github.com/XAOSTECH/encheck/blob/main/LICENSE"><img alt="Licence" src="https://img.shields.io/badge/licence-unknown-green?style=for-the-badge"></a>
+  <a href="https://github.com/XAOSTECH/encheck/blob/main/LICENSE"><img alt="Licence" src="https://img.shields.io/badge/licence-GPL--3.0-green?style=for-the-badge"></a>
 </p>
 
 
